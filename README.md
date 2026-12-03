@@ -11,3 +11,5 @@
 6. [Creación de consultas personalizadas y diseño de nuevos paneles](docs/6-consultas-y-paneles-personalizados.md)
 7. [Alertas con Gmail](docs/7-alertas-gmail.md)
 8. [Tarea: monitorización de bases de datos MariaDB](docs/8-tarea-monitorizacion-mariadb.md)
+
+*ACLARACIÓN: Claude Code ha sido usado unicamente para mejorar y estructurar los md que conforman a este repositorio; su contenido y proceso paso a paso es completamente humano*
